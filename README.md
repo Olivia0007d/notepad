@@ -87,17 +87,11 @@ The app is **local-first**: notes, labels and settings live in an on-device Room
 ## Install
 
 <p align="center">
-  <a href="https://f-droid.org/packages/com.deepanjanxyz.notepad/">
-    <img src="docs/badges/fdroid.png" alt="Get it on F-Droid" height="64" />
-  </a>
-  <a href="https://apt.izzysoft.de/packages/com.deepanjanxyz.notepad">
-    <img src="docs/badges/izzyondroid.png" alt="Get it on IzzyOnDroid" height="64" />
-  </a>
+  <a href="https://f-droid.org/packages/com.deepanjanxyz.notepad/"><img src="docs/badges/fdroid.png" alt="Get it on F-Droid" height="56"></a>
+  <a href="https://apt.izzysoft.de/packages/com.deepanjanxyz.notepad/"><img src="docs/badges/izzyondroid.png" alt="Get it on IzzyOnDroid" height="56"></a>
 </p>
 
-Install from **F-Droid** or **IzzyOnDroid** and let your F-Droid client keep it up to date. To install by hand, download the signed APK from the [latest release](https://github.com/deepanjanxyz/notepad/releases/latest) and open it on your device.
-
-Elite Memo Pro runs on Android 7.0 (API 24) and newer.
+<p align="center">Or download the signed APK from the <a href="https://github.com/deepanjanxyz/notepad/releases/latest">latest release</a>. Runs on Android 7.0 and newer.</p>
 
 ## Roadmap
 
